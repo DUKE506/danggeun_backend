@@ -1,3 +1,5 @@
-import User from './user';
+import User from "./user";
+import Product from "./product";
+import Group from "./group";
 
-export const routes = [...User];
+export const routes = [...User, ...Product, ...Group];
